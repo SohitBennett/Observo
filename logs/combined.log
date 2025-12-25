@@ -4,3 +4,8 @@
 {"level":"info","message":"HTTP server closed","timestamp":"2025-12-25T16:58:37.110Z"}
 {"level":"info","message":"WebSocket server initialized","timestamp":"2025-12-25T16:59:39.088Z"}
 {"level":"info","message":"> Ready on http://localhost:4000","timestamp":"2025-12-25T16:59:39.092Z"}
+{"level":"info","message":"SIGINT signal received: closing HTTP server","timestamp":"2025-12-25T17:12:45.861Z"}
+{"level":"info","message":"HTTP server closed","timestamp":"2025-12-25T17:17:41.205Z"}
+{"level":"info","message":"WebSocket server initialized","timestamp":"2025-12-25T17:18:10.787Z"}
+{"level":"info","message":"> Ready on http://localhost:4000","timestamp":"2025-12-25T17:18:10.791Z"}
+{"level":"info","message":"SIGINT signal received: closing HTTP server","timestamp":"2025-12-25T17:50:14.290Z"}
