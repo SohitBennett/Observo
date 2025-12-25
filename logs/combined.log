@@ -1,0 +1,6 @@
+{"level":"info","message":"WebSocket server initialized","timestamp":"2025-12-25T16:55:16.972Z"}
+{"level":"info","message":"> Ready on http://localhost:4000","timestamp":"2025-12-25T16:55:16.976Z"}
+{"level":"info","message":"SIGINT signal received: closing HTTP server","timestamp":"2025-12-25T16:58:19.421Z"}
+{"level":"info","message":"HTTP server closed","timestamp":"2025-12-25T16:58:37.110Z"}
+{"level":"info","message":"WebSocket server initialized","timestamp":"2025-12-25T16:59:39.088Z"}
+{"level":"info","message":"> Ready on http://localhost:4000","timestamp":"2025-12-25T16:59:39.092Z"}
