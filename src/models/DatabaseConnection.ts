@@ -5,7 +5,8 @@ import { ObjectId } from 'mongodb';
 
 export interface DatabaseConnection {
   _id?: ObjectId;
-  userId: ObjectId;
+  // userId: ObjectId;
+  ownerId: string;
   name: string;
   uri: string;
   encryptedCredentials: string;
